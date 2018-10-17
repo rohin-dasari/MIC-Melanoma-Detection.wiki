@@ -10,4 +10,4 @@ Here's a link to a few DIY smart mirrors builds that we may be able to use as a 
 
 Here's a link to the training data for melanomas: https://challenge.kitware.com/#phase/5840f53ccad3a51cc66c8dab
 
-Here's a link that defines the key things to look for when diagnosing melanoma: 
+Here's a link that defines the key things to look for when diagnosing melanoma: https://www.skincancer.org/skin-cancer-information/melanoma/melanoma-warning-signs-and-images/do-you-know-your-abcdes#panel1-1
